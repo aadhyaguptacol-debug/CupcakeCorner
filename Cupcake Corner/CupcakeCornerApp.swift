@@ -1,8 +1,9 @@
 import SwiftUI
 
-@main struct MyApp: App {
+@main
+struct CupcakeCornerApp: App {
     var body: some Scene {
-        WindowGrou {
+        WindowGroup {
             ContentView()
         }
     }
